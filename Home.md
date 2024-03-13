@@ -1,5 +1,3 @@
-
-[2024-03-07 Meeting Mins .pdf](https://github.com/jimanguba/bookshelf/files/14580713/2024-03-07.Meeting.Mins.pdf)
 Welcome to the bookshelf wiki!
 
 Below are our meeting minutes! 
@@ -16,7 +14,7 @@ Below are our meeting minutes!
 [2024_02_26 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14428389/2024_02_26.Meeting.Mins.pdf)\
 **Sprint 3**\
 [2024-03-04_Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14580616/2024-03-04_Meeting.Mins.pdf)\
-[2024-03-07 Meeting Mins .pdf](https://github.com/jimanguba/bookshelf/files/14580714/2024-03-07.Meeting.Mins.pdf)
+[2024-03-07 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14580714/2024-03-07.Meeting.Mins.pdf)
 
 
 
