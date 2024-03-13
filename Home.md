@@ -1,3 +1,5 @@
+
+[2024-01-17_Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14580730/2024-01-17_Meeting.Mins.pdf)
 Welcome to the bookshelf wiki!
 
 Below are our meeting minutes! 
