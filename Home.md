@@ -12,7 +12,7 @@ Below are our meeting minutes!
 [2024-02-14_Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14428341/2024-02-14_Meeting.Mins.pdf)\
 [2020_02_21 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14428365/2020_02_21.Meeting.Mins.pdf)\
 [2024_02_26 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14428389/2024_02_26.Meeting.Mins.pdf)\
-**Sprint 3**
+**Sprint 3**\
 [2024-03-04_Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14580616/2024-03-04_Meeting.Mins.pdf)
 
 
