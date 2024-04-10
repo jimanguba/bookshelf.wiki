@@ -13,5 +13,6 @@ Sprint 3\
 [2024-03-07-Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14926639/2024-03-07-Meeting.Mins.pdf)\
 Sprint 4\
 [2024_03_18 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14926654/2024_03_18.Meeting.Mins.pdf)\
-[2024_04_01 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14926650/2024_04_01.Meeting.Mins.pdf)
-
+[2024_04_01 Meeting Mins.pdf](https://github.com/jimanguba/bookshelf/files/14926650/2024_04_01.Meeting.Mins.pdf)\
+Block Diagram\
+![Block Diagram](https://github.com/jimanguba/bookshelf/assets/156482119/4a766478-6a49-4a4f-9694-4bfa831e5b7c)
